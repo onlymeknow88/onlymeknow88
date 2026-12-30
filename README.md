@@ -1,7 +1,4 @@
-# Hi, I'm Fadjri Wivindi 👋
-
-Software Engineer building enterprise web systems and offline-first
-mobile apps for mining site operations in Indonesia.
+![Fadjri Wivindi — Software Engineer, Laravel, React, React Native. Enterprise web and offline-first mobile systems for mining operations.](assets/hero.svg)
 
 Since September 2023, I have been building and maintaining core
 enterprise systems serving approximately 2,000 users across mining
@@ -9,6 +6,8 @@ operations — covering areas such as HSE management, site access and
 camp operations, permit compliance, and vendor document handover.
 My work spans user requirement analysis, development, API integration,
 UAT, and production deployment.
+
+![Proof at a glance: approximately 2,000 users, 4 core enterprise systems, building since September 2023, 747 GitHub contributions in the last year](assets/proof.svg)
 
 ## What I build
 
@@ -26,6 +25,8 @@ Laravel · React · Inertia · React Native (Expo) · TypeScript ·
 Next.js · C# / .NET · MySQL · PostgreSQL · Azure · Power Automate · GIS
 
 ## Featured projects
+
+![Selected work: geotagging-mobile-expo, smartbast, and signease](assets/projects.svg)
 
 - **[geotagging-mobile-expo](https://github.com/onlymeknow88/geotagging-mobile-expo)** — offline-first React Native (Expo) field data collection app with geo-tagged photos, GPS/compass watermark, QR label scanning, and SQLite sync.
 - **[smartbast](https://github.com/onlymeknow88/smartbast)** — sanitized public demo of SMART BAST/BAPP, a digital vendor handover document system built with Laravel and React/Inertia, featuring PO/BOQ validation, multi-tier approval, bilingual PDF generation, and QR certificate verification.
