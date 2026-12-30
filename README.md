@@ -26,11 +26,11 @@ Next.js · C# / .NET · MySQL · PostgreSQL · Azure · Power Automate · GIS
 
 ## Featured projects
 
-![Selected work: geotagging-mobile-expo, smartbast, and signease](assets/projects.svg)
+![Selected work: geotagging-mobile-expo, smartbast, and aimsv1](assets/projects.svg)
 
 - **[geotagging-mobile-expo](https://github.com/onlymeknow88/geotagging-mobile-expo):** offline-first React Native (Expo) field data collection app with geo-tagged photos, GPS/compass watermark, QR label scanning, and SQLite sync.
 - **[smartbast](https://github.com/onlymeknow88/smartbast):** sanitized public demo of SMART BAST/BAPP, a digital vendor handover document system built with Laravel and React/Inertia, featuring PO/BOQ validation, multi-tier approval, bilingual PDF generation, and QR certificate verification.
-- **[signease](https://github.com/onlymeknow88/signease):** PDFinaja, a client-side PDF signer and annotator built with Next.js and TypeScript. Documents are processed entirely in the browser and never uploaded to a server.
+- **[aimsv1](https://github.com/onlymeknow88/aimsv1):** sanitized public demo of AIMS, an Asset Integrity Management System built with Laravel, Inertia, and React, with CSMS, PICA, audit, document system, and field leadership modules.
 
 ## GitHub activity
 
