@@ -1,16 +1,44 @@
-## Hi there 👋
+# Hi, I'm Fadjri Wivindi 👋
 
-<!--
-**onlymeknow88/onlymeknow88** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Software Engineer building enterprise web systems and offline-first
+mobile apps for mining site operations in Indonesia.
 
-Here are some ideas to get you started:
+Since September 2023, I have been building and maintaining core
+enterprise systems serving approximately 2,000 users across mining
+operations — covering areas such as HSE management, site access and
+camp operations, permit compliance, and vendor document handover.
+My work spans user requirement analysis, development, API integration,
+UAT, and production deployment.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## What I build
+
+- **Enterprise web systems** — Laravel and React/Inertia applications
+  for operational workflows, approvals, and reporting
+- **Offline-first mobile apps** — React Native (Expo, TypeScript) apps
+  with GPS, compass, geo-tagging, and local storage for field work
+  with limited connectivity
+- **Workflow automation** — approval flows and integrations that replace
+  manual, paper-based processes
+
+## Tech stack
+
+Laravel · React · Inertia · React Native (Expo) · TypeScript ·
+Next.js · C# / .NET · MySQL · PostgreSQL · Azure · Power Automate · GIS
+
+## Featured projects
+
+- **[signease](https://github.com/onlymeknow88/signease)** — PDFinaja,
+  a client-side PDF signer and annotator built with Next.js and
+  TypeScript. Documents are processed entirely in the browser and
+  never uploaded to a server.
+- **[opencode-agents-pack](https://github.com/onlymeknow88/opencode-agents-pack)** —
+  a personal pack of agents, commands, rules, and skills for
+  AI coding tools, installable with `npx`.
+- **[finance-demo](https://github.com/onlymeknow88/finance-demo)** —
+  a personal finance tracking web demo with budgets, transactions,
+  categories, and PDF reports.
+
+## Connect
+
+- Portfolio: https://ayah2ngoding.my.id
+- LinkedIn: https://www.linkedin.com/in/fadjri-wivindi-7a3387211
