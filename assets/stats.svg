@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="230" viewBox="0 0 800 230" role="img" aria-label="GitHub activity: 747 contributions, 115 active days. Top languages JavaScript, TypeScript, HTML, PHP, CSS.">
+  <rect width="800" height="230" rx="14" fill="#0d1117"/>
+  <rect x="0.5" y="0.5" width="799" height="229" rx="14" fill="none" stroke="#30363d"/>
+  <text x="32" y="44" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="19" font-weight="700" fill="#f0f6fc">GitHub activity</text>
+  <text x="32" y="68" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#8b949e">Public repositories only · snapshot December 2026</text>
+  <text x="32" y="122" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="34" font-weight="700" fill="#3fb950">747</text>
+  <text x="32" y="146" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#c9d1d9">contributions in the last year</text>
+  <text x="270" y="122" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="34" font-weight="700" fill="#58a6ff">115</text>
+  <text x="270" y="146" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" fill="#c9d1d9">active days</text>
+  <text x="470" y="96" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#f0f6fc">Top languages in public code</text>
+  <g font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#c9d1d9">
+    <text x="470" y="122">JavaScript</text><rect x="552" y="113" width="128" height="9" rx="4" fill="#f1e05a"/><text x="688" y="122">64%</text>
+    <text x="470" y="144">TypeScript</text><rect x="552" y="135" width="46" height="9" rx="4" fill="#3178c6"/><text x="688" y="144">23%</text>
+    <text x="470" y="166">HTML</text><rect x="552" y="157" width="14" height="9" rx="4" fill="#e34c26"/><text x="688" y="166">7%</text>
+    <text x="470" y="188">PHP</text><rect x="552" y="179" width="10" height="9" rx="4" fill="#4F5D95"/><text x="688" y="188">5%</text>
+    <text x="470" y="210">CSS</text><rect x="552" y="201" width="6" height="9" rx="3" fill="#663399"/><text x="688" y="210">2%</text>
+  </g>
+  <text x="32" y="198" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#8b949e">Most production work lives in private repositories.</text>
+</svg>
